@@ -1,0 +1,14 @@
+ktor:
+    deployment:
+        port: 8080
+        host: 0.0.0.0
+    application:
+        modules:
+            - org.delcom.ApplicationKt.module
+
+database:
+    host: localhost
+    port: 5432
+    name: delcom_db
+    user: postgres
+    password: password
